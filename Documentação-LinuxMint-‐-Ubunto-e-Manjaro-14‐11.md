@@ -150,3 +150,79 @@ Depois de reiniciar:
 Vá em Configurações → Armazenamento
 
 Selecione a ISO e clique em Remover disco virtual
+
+Requisitos Mínimos
+
+Funciona, mas não é o ideal.
+
+CPU: 1 núcleo de 1 GHz
+
+RAM: 1 GB (XFCE) / 2 GB (KDE ou GNOME)
+
+Armazenamento: 30 GB livres
+
+Placa de vídeo: qualquer integrada (Intel/AMD/NVIDIA)
+
+Tela: 1024×768
+
+Requisitos Recomendados (para rodar bem)
+
+Para ter uma experiência fluida e rápida:
+
+CPU: 2 ou mais núcleos (Intel i3/i5, AMD Ryzen, etc.)
+
+RAM:
+
+4 GB → XFCE
+
+8 GB → KDE ou GNOME
+
+Armazenamento:
+
+SSD de 60 GB ou mais (muito mais rápido)
+
+Placa de vídeo:
+
+Intel ou AMD integrada já serve
+
+NVIDIA também funciona (pode precisar de driver proprietários)
+
+🎮 Para jogos ou uso pesado
+
+Se você quer jogar ou programar pesado:
+
+CPU: 4 núcleos (i5, Ryzen 5 ou melhor)
+
+RAM: 8–16 GB
+
+GPU: NVIDIA GTX/RTX ou AMD Radeon
+
+SSD: 120 GB pra cima
+
+💬 Resumo rápido:
+
+Roda em quase qualquer PC, até fracos.
+
+Para usar confortável: 4 GB RAM + SSD já basta.
+
+Para KDE e GNOME, 8 GB RAM deixa muito mais suave.
+
+---
+
+# Documentação
+
+instalei as ISO's do Ubunto 24.04 e o Manjaro 25.10
+
+tentei começar baixando o Ubunto no virtual box, porém estava dando erro e não conseguimos baixar,
+
+primeiro no Manjaro baixei o brave usando os comandos no terminal:
+
+**sudo pacman -S brave-browser**
+
+depois em segundo, baixei o chrome usando outro comando:
+
+**pamac build google-chrome**
+
+e por fim baixei o visual code usando mais um comando:
+
+**pamac build visual-studio-code-bin
