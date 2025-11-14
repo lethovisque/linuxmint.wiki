@@ -225,4 +225,4 @@ depois em segundo, baixei o chrome usando outro comando:
 
 e por fim baixei o visual code usando mais um comando:
 
-**pamac build visual-studio-code-bin
+**pamac build visual-studio-code-bin**
