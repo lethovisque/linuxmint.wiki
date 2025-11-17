@@ -1,27 +1,28 @@
 # Oque é Ubuntu Desktop 24.04 e para que serve?
 
+
 Ubuntu Desktop 24.04 é a versão mais recente do Ubuntu para computadores pessoais, lançada em 2024.
 Ele é um sistema operacional Linux gratuito, fácil de usar e focado em estabilidade e segurança.
 
-Para que serve
+> _Para que serve_
 
-Usar no dia a dia: navegar na internet, estudar, trabalhar, assistir vídeos, ouvir música.
+**uso diário:** navegar na internet, estudar, trabalhar, assistir vídeos, ouvir música.
 
-Produtividade: já vem com pacote Office (LibreOffice), loja de aplicativos, suporte a impressoras e atualizações automáticas.
+**Produtividade:** já vem com pacote Office (LibreOffice), loja de aplicativos, suporte a impressoras e atualizações automáticas.
 
-Desenvolvimento: muito usado por programadores por ser leve, seguro e ter suporte a ferramentas como Python, Node, Docker, etc.
+**Desenvolvimento:** muito usado por programadores por ser leve, seguro e ter suporte a ferramentas como Python, Node, Docker, etc.
 
-Segurança e estabilidade: ideal para quem quer um sistema rápido, sem vírus e que não trava.
+**Segurança e estabilidade:** ideal para quem quer um sistema rápido, sem vírus e que não trava.
 
-LTS (Long Term Support): a versão 24.04 recebe atualizações e correções por 5 anos, garantindo longevidade.
+**LTS (Long Term Support):** a versão 24.04 recebe atualizações e correções por 5 anos, garantindo longevidade.
 
-Em resumo - o Ubuntu Desktop 24.04 é um sistema operacional moderno, gratuito, estável e seguro para uso geral e profissional no computador.
+---
 
 # O que é Manjaro Desktop 24.04 para que serve e como instalar
 
 Manjaro Desktop 25.10 é uma versão recente do Manjaro, um sistema operacional baseado no Arch Linux, porém muito mais fácil de instalar e usar.
 
-O que é
+> _O que é_
 
 Um sistema operacional Linux rápido, moderno e voltado para usuários que querem desempenho e controle.
 
@@ -29,21 +30,21 @@ Usa o gerenciador de pacotes Pacman, com acesso ao repositório Arch e ao AUR (r
 
 Para que serve
 
-Uso diário: navegar, estudar, trabalhar, jogos e multimídia.
+**Uso diário:** navegar, estudar, trabalhar, jogos e multimídia.
 
-Personalização total: KDE, GNOME ou XFCE, todos bem otimizados.
+**Personalização total:** KDE, GNOME ou XFCE, todos bem otimizados.
 
-Desenvolvimento: ótimo para programadores, com acesso rápido às versões mais novas de softwares.
+**Desenvolvimento:** ótimo para programadores, com acesso rápido às versões mais novas de softwares.
 
-Desempenho: ideal para quem quer um sistema rápido e atualizado com frequência.
+**Desempenho:** ideal para quem quer um sistema rápido e atualizado com frequência.
 
-Como usar
+> _Como usar_
 
 Instalar: baixe a ISO, coloque em um pendrive e siga o instalador gráfico Calamares (bem simples).
 
 Atualizar: use a ferramenta gráfica do Manjaro ou o comando sudo pacman -Syu.
 
-Instalar programas:
+### **Instalar programas:**
 
 Pela loja de apps (Pamac)
 
@@ -53,8 +54,7 @@ Personalizar: ajuste tema, atalhos e aparência do desktop.
 
 Manter o sistema: só atualizar regularmente — Manjaro é rolling release (sempre recebe novas versões).
 
-Resumo
-Manjaro Desktop 25.10 é um Linux rápido, moderno e personalizável, ideal para quem quer desempenho e versões atualizadas de programas. Fácil de instalar, usar e manter.
+---
 
  - Como instalar o Manjaro no VirtualBox
 1. Baixe o Manjaro
