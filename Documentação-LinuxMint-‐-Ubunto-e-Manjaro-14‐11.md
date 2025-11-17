@@ -208,21 +208,3 @@ Para usar confortável: 4 GB RAM + SSD já basta.
 Para KDE e GNOME, 8 GB RAM deixa muito mais suave.
 
 ---
-
-# Documentação
-
-instalei as ISO's do Ubunto 24.04 e o Manjaro 25.10
-
-tentei começar baixando o Ubunto no virtual box, porém estava dando erro e não conseguimos baixar,
-
-primeiro no Manjaro baixei o brave usando os comandos no terminal:
-
-**sudo pacman -S brave-browser**
-
-depois em segundo, baixei o chrome usando outro comando:
-
-**pamac build google-chrome**
-
-e por fim baixei o visual code usando mais um comando:
-
-**pamac build visual-studio-code-bin**
